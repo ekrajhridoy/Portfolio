@@ -1,0 +1,5 @@
+[{"title":"Many Dialects, Many Languages, One Cultural Lens: Evaluating Multilingual VLMs for Bengali Culture Understanding Across Historically Linked Languages and Regional Dialects",
+"authors":"Hridoy, A. E., et al.","venue":"EMNLP 2026 Findings","year":2026,"type":"Conference","status":"Accepted",
+"summary":"Introduces BanglaVerse, a benchmark of 1,152 curated images expanded to over 32K artifacts across 4 languages and 5 Bangla dialects. Evaluating multilingual VLMs on visual question answering and captioning shows significant performance drops on dialectal, cross-lingual and knowledge-intensive cultural content.",
+"keywords":["Vision-language models","Bangla","Low-resource languages","Benchmark"],
+"links":{"arXiv":"https://arxiv.org/abs/2603.21165","Code":"https://github.com/Labib1610/BanglaVerseV2","Website":"https://labib1610.github.io/BanglaVerse/"}}]
